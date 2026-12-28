@@ -63,7 +63,7 @@
       es: Un servidor MCP no oficial que conecta el aula virtual de la facu con tu agente de IA. Lee cursos, foros y apuntes y, con tu confirmación, publica en los foros o entrega tareas.
     links:
       - { label: utnmcp.com.ar ↗, url: "https://utnmcp.com.ar/" }
-      - { label: GitHub ↗, url: "https://github.com/marianelavflora/unc-mcp" }
+      - { label: GitHub ↗, url: "https://github.com/maviflora/unc-mcp" }
       - { label: npm ↗, url: "https://www.npmjs.com/package/unc-mcp" }
       - { label: Post ↗, url: "https://x.com/mavifloraa/status/2114270347466002498" }
 
@@ -90,7 +90,7 @@
       es: "Un agente de IA para que freelancers latinoamericanos cobren por hitos y entre países, sin pasar nunca por el dólar. La freelancer le cuenta el trabajo con sus palabras y el agente lo arma en hitos; el cliente deposita todo por adelantado en su stablecoin de Ripio (wARS, wBRL, wMXN); con cada entrega aprobada el agente cotiza en Textile, convierte onchain y le paga en su moneda, con recibo. Si el cliente no responde, a los 3 días le recuerda y a los 6 libera el pago solo. Anda en Celo mainnet: un pago entre monedas completo (3.000 wARS → 10,05 wBRL por Textile) y su propia identidad ERC-8004 (agentId 10058)."
     links:
       - { label: App ↗, url: "https://pacta-dun.vercel.app" }
-      - { label: GitHub ↗, url: "https://github.com/marianelavflora/pacta" }
+      - { label: GitHub ↗, url: "https://github.com/maviflora/pacta" }
 
 - id: dou
   featured: 3
@@ -165,7 +165,7 @@
       es: Un juego hecho en Godot, donde participé como game dev.
     links:
       - { label: itch.io ↗, url: "https://marianelavflora.itch.io/damian-quest" }
-      - { label: GitHub ↗, url: "https://github.com/marianelavflora/cordoba-game-jam-2026" }
+      - { label: GitHub ↗, url: "https://github.com/maviflora/cordoba-game-jam-2026" }
 
 - id: che-voz
   date: 2025-09
