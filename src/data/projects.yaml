@@ -92,25 +92,6 @@
       - { label: App ↗, url: "https://pacta-dun.vercel.app" }
       - { label: GitHub ↗, url: "https://github.com/marianelavflora/pacta" }
 
-- id: robot-el-cono
-  date: 2026-09
-  type: robot
-  status: { kind: wip, label: WIP }
-  tech: [ESP32]
-  event:
-    emoji: 🤖
-    title: robotElCono
-    text:
-      en: A robot I'm building for the office at work.
-      es: Un robot que estoy haciendo para la oficina del laburo.
-    meta: { en: ESP32 · Work in progress, es: ESP32 · En progreso }
-  product:
-    emoji: 🤖
-    title: robotElCono
-    text:
-      en: "A robot I'm building with an ESP32, based on Dou. Its job: live at the office and tell jokes to my coworkers."
-      es: "Un robot que estoy armando con una ESP32, basado en Dou. Su laburo: vivir en la oficina y tirarle chistes a mis compañeros."
-
 - id: dou
   featured: 3
   date: 2026-09
